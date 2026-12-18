@@ -18,48 +18,95 @@
 
 ---
 
-## ✦ ABOUT ME
+## ✦ BEHIND THE PROFILE
+
+<div align="center">
+
+# ✨ SHAKEELA SYED
+
+### Software Engineering Student | Aspiring QA Engineer
+
+*Turning curiosity into creativity, and ideas into meaningful digital experiences.*
+
+</div>
 
 <table>
 <tr>
-<td width="60%">
+<td width="65%" valign="top">
 
-### Hello, I'm Shakeela! 👋
+### 👑 A Little About Me
 
-I'm a final-year **BS Software Engineering student** passionate about technology, software quality, and creative digital experiences.
+I'm Shakeela — a passionate Software Engineering student who believes that every great digital experience begins with creativity, precision, and attention to detail.
 
-- 🧪 Interested in Software Quality Assurance
-- 🔍 Exploring Manual Software Testing
-- 🎨 UI/UX Design enthusiast
-- 💻 Learning Frontend Development
-- 🌱 Always exploring and improving
+My interests lie in exploring the world of **Software Quality Assurance**, understanding how applications work, discovering issues, and helping create better user experiences.
+
+I enjoy combining analytical thinking with creative ideas, whether it's testing software, designing interfaces, or learning something new.
+
+### 💎 My Philosophy
+
+- Quality is never an accident.
+- Every detail makes a difference.
+- Every challenge is an opportunity to grow.
+- Learning never stops.
 
 </td>
-<td width="40%" align="center">
+<td width="35%" valign="top" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shakeelasyed110&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0618&title_color=D9A7FF&icon_color=BD7AFF&text_color=FFFFFF" width="100%"/>
+### 🌙 My Identity
+
+**🎓 Education**  
+BS Software Engineering
+
+**🧪 Passion**  
+Software Quality Assurance
+
+**🎨 Creative Side**  
+UI/UX Design
+
+**💻 Exploring**  
+Frontend Development
+
+**🚀 Mindset**  
+Learn • Build • Improve
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+### ✨ MY JOURNEY
+
+`CREATIVITY`　✦　`QUALITY`　✦　`INNOVATION`　✦　`GROWTH`
+
+**Not just writing code or testing applications — building a mindset of excellence.**
+
+</div>
+
+---
 
 ## ✦ TECH STACK & SKILLS
 
 <div align="center">
 
 ### Quality Assurance
+
 <img src="https://img.shields.io/badge/Manual%20Testing-8E44AD?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/STLC-9B59B6?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Test%20Cases-BF7FFF?style=for-the-badge"/>
 
 ### Design & Development
+
 <img src="https://skillicons.dev/icons?i=figma,html,css,js" />
 
 ### Productivity
+
 <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Microsoft%20Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/>
 
 </div>
+
+---
 
 ## ✦ FEATURED PROJECTS
 
@@ -98,6 +145,8 @@ Automated student grade and analytics spreadsheet project.
 </tr>
 </table>
 
+---
+
 ## ✦ GITHUB ACTIVITY
 
 <div align="center">
@@ -109,6 +158,8 @@ Automated student grade and analytics spreadsheet project.
 <img width="80%" src="https://streak-stats.demolab.com?user=shakeelasyed110&theme=midnight-purple&hide_border=true&background=0D0618&ring=D9A7FF&fire=BD7AFF&currStreakLabel=D9A7FF"/>
 
 </div>
+
+---
 
 ## ✦ LET'S CONNECT
 
