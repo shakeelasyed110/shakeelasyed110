@@ -1,79 +1,135 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17132D,50:563A8A,100:C084FC&height=220&section=header&text=SHAKEELA%20SYED&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20SQA%20%7C%20UI%2FUX&descAlignY=58" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090014,30:32105C,65:8139B5,100:E0A3FF&text=SHAKEELA%20SYED&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20QUALITY%20ASSURANCE&descSize=15&descAlignY=60&animation=fadeIn"/>
 
-# ✨ Shakeela Syed
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=22&duration=3000&pause=900&color=D9A7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Universe+%E2%9C%A8;Software+Engineering+Student;Aspiring+QA+Engineer+%F0%9F%A7%AA;Designing.+Testing.+Learning.+Growing." />
 
-### Software Engineering Student | Aspiring QA Engineer
+<br/>
 
-*Learning, Testing, Creating & Growing.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/shakeelasyed110)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shakeela-syed)
+<a href="https://github.com/shakeelasyed110">
+<img src="https://img.shields.io/badge/GitHub-Follow-9B59B6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/shakeela-syed">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-BF7FFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## ✦ ABOUT ME
 
-- 🎓 Final-year BS Software Engineering student.
-- 🧪 Interested in Software Quality Assurance and Manual Testing.
-- 🎨 Interested in UI/UX Design using Figma.
-- 💻 Exploring Frontend Development.
-- 🌱 Always learning new technologies and improving my skills.
+<table>
+<tr>
+<td width="60%">
 
-## 🛠️ Skills
+### Hello, I'm Shakeela! 👋
 
-| Category | Skills |
-|---|---|
-| QA & Testing | Manual Testing, STLC, Test Cases |
-| Design | Figma, UI/UX Design |
-| Development | HTML, CSS, JavaScript |
-| Productivity | MS Excel, MS Word |
+I'm a final-year **BS Software Engineering student** passionate about technology, software quality, and creative digital experiences.
 
-## 🚀 Projects
+- 🧪 Interested in Software Quality Assurance
+- 🔍 Exploring Manual Software Testing
+- 🎨 UI/UX Design enthusiast
+- 💻 Learning Frontend Development
+- 🌱 Always exploring and improving
 
-**1. E-Commerce Application Test Suite**  
-Software testing project focused on an e-commerce application.
+</td>
+<td width="40%" align="center">
 
-**2. Healthcare & Doctor Appointment Mobile App UI**  
-Mobile application UI design project.
+<img src="https://github-readme-stats.vercel.app/api?username=shakeelasyed110&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0618&title_color=D9A7FF&icon_color=BD7AFF&text_color=FFFFFF" width="100%"/>
 
-**3. Student Academic Portal Dashboard**  
-Academic portal dashboard project.
+</td>
+</tr>
+</table>
 
-**4. Automated Student Grade & Analytics Sheet**  
-Student grades and analytics spreadsheet project.
-
-## 🎓 Education
-
-**BS Software Engineering**  
-Final-Year Student
-
-## 📊 GitHub Statistics
+## ✦ TECH STACK & SKILLS
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=shakeelasyed110&show_icons=true&theme=tokyonight&hide_border=true"/>
+### Quality Assurance
+<img src="https://img.shields.io/badge/Manual%20Testing-8E44AD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STLC-9B59B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Test%20Cases-BF7FFF?style=for-the-badge"/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakeelasyed110&layout=compact&theme=tokyonight&hide_border=true"/>
+### Design & Development
+<img src="https://skillicons.dev/icons?i=figma,html,css,js" />
 
-<img src="https://streak-stats.demolab.com?user=shakeelasyed110&theme=tokyonight&hide_border=true"/>
+### Productivity
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft%20Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/>
 
 </div>
 
-## 🤝 Connect With Me
+## ✦ FEATURED PROJECTS
 
-- **Email:** syedashakeela13@gmail.com
-- **LinkedIn:** [Shakeela Syed](https://www.linkedin.com/in/shakeela-syed)
-- **GitHub:** [shakeelasyed110](https://github.com/shakeelasyed110)
+<table>
+<tr>
+<td width="50%">
+
+### 🛒 E-Commerce Test Suite
+
+Software testing project focused on an e-commerce application.
+
+</td>
+<td width="50%">
+
+### 🏥 Healthcare App UI
+
+Healthcare and doctor appointment mobile application UI design.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🎓 Student Portal Dashboard
+
+Student academic portal dashboard project.
+
+</td>
+<td width="50%">
+
+### 📊 Grade Analytics Sheet
+
+Automated student grade and analytics spreadsheet project.
+
+</td>
+</tr>
+</table>
+
+## ✦ GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17132D,50:563A8A,100:C084FC&height=110&section=footer"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shakeelasyed110&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0618&title_color=D9A7FF&icon_color=BD7AFF&text_color=FFFFFF"/>
 
-**✨ Building my future, one project at a time.**
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakeelasyed110&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0618&title_color=D9A7FF&text_color=FFFFFF"/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=shakeelasyed110&theme=midnight-purple&hide_border=true&background=0D0618&ring=D9A7FF&fire=BD7AFF&currStreakLabel=D9A7FF"/>
+
+</div>
+
+## ✦ LET'S CONNECT
+
+<div align="center">
+
+<a href="mailto:syedashakeela13@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-9B59B6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shakeela-syed">
+<img src="https://img.shields.io/badge/LinkedIn-Shakeela%20Syed-8E44AD?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/shakeelasyed110">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**"Dream. Design. Test. Create. Repeat."** ✨
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:32105C,65:8139B5,100:E0A3FF&height=120&section=footer"/>
 
 </div>
