@@ -147,7 +147,7 @@ Automated student grade and analytics spreadsheet project.
 
 ---
 
-## ✦ GITHUB ACTIVITY
+##  GITHUB ACTIVITY
 
 <div align="center">
 
@@ -161,7 +161,7 @@ Automated student grade and analytics spreadsheet project.
 
 ---
 
-## ✦ LET'S CONNECT
+##  LET'S CONNECT
 
 <div align="center">
 
@@ -179,7 +179,7 @@ Automated student grade and analytics spreadsheet project.
 
 <br/><br/>
 
-**"Dream. Design. Test. Create. Repeat."** ✨
+**"Dream. Design. Test. Create. Repeat."** 
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:32105C,65:8139B5,100:E0A3FF&height=120&section=footer"/>
 
